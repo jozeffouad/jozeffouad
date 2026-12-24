@@ -25,10 +25,10 @@ I love turning complex problems into beautiful, user-friendly applications.
 </p>
 
 - **Languages:** Dart, Python  
-- **Frameworks:** Flutter (Android, iOS, Web)  
+- **Frameworks:** Flutter (Android, iOS, Web, Desktop)  
 - **State Management:** Provider / Bloc  
-- **Backend & Database:** Firebase, SQL, API  
-- **Tools:** Git, GitHub, VS Code, Antigravity, Cursor, ChatGPT, Claude, Gemini, Canva
+- **Backend & Database:** Firebase, Supabase, SQL, API  
+- **Tools:** Git, GitHub, VS Code, Antigravity, Cursor, ChatGPT, Claude, Gemini, Codex, Canva
 
 ---
 
