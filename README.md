@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm <span style="color:#00bfff;">Jozef Fouad</span> 👋</h1>
 
 <p align="center">
-  🚀 <strong>Flutter Developer</strong> | Dart Enthusiast | Mobile App Creator  
+   <strong>Flutter Developer</strong> | Programming and AI instructor | Mobile App Creator  
 </p>
 
 ---
